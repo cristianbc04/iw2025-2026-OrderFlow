@@ -48,7 +48,7 @@ public class GestionarCarrito {
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
 
         carrito.setPrecio_total(nuevoTotal);
-        
+
         carritoRepository.save(carrito);
     }
 }
